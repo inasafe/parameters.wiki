@@ -1,7 +1,7 @@
 Step by step to release parameters package to PyPi.
 
 1. Make sure all needed PRs are merged.
-2. Edit the version in the `setup.py` to match the new version, and commit the changes e.g. `git commit -am "Bump version 1.0.2"
+2. Edit the version in the `setup.py` to match the new version, and commit the changes e.g. `git commit -am "Bump version 1.0.2"`
 3. Make a PR to master, and merge it after all tests pass.
 4. Run `git fetch origin` to fetch the latest state.
 5. Run `git checkout origin/master` to switch to the latest state locally.
